@@ -1,9 +1,5 @@
 const url = "https://jsonplaceholder.typicode.com/posts/1";
 
-//your JS code here. If required.
-
-const url = "https://jsonplaceholder.typicode.com/todos/1";
-
 async function fetchData(callback) {
     const response = await fetch(url);
     const data = await response.json();
